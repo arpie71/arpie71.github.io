@@ -1,5 +1,5 @@
 ---
-title: "`Rededicating Ourselves to the Cause of Bleeding Africa': Sociotropic Portrayals of Economic Cooperation in US Black Newspapers, 1946-1989"
+title: "`Rededicating Ourselves to the Cause of Bleeding Africa`: Sociotropic Portrayals of Economic Cooperation in US Black Newspapers, 1946-1989"
 collection: working
 category: working
 subcategory: Text

@@ -18,9 +18,15 @@ Education
 
 Work experience
 ======
-* 9/2017 -    Associate Research Scholar (from 7/22), Research manager (9/17-7/22)
+
+* 1/2027 Research Scholar
+  * University of Toronto, Department of History
+     * Developed pipeline for Named Entity Recognition and Named Entity Linking on Canadian declassified government documents
+     * Will work on OCR package to improve OCR quality
+
+* _9/2017 - 7/2026    Associate Research Scholar (from 7/22), Research manager (9/17-7/22)_
   * COLUMBIA UNIVERSITY, History Lab
-  * Develop and deploy original analysis tools, including Python and SQL to extract metadata from large collections of historical documents
+  * Developed and deployed original analysis tools, including Python and SQL to extract metadata from large collections of historical documents
      * Trained and utilized NER model in Python to perform Named Entity Recognition
      * Created knowledge base of entities for use with an Named Entity Linking pipeline
      * Used gensim (Python) and STM (R) packages to run topic modeling on documents
