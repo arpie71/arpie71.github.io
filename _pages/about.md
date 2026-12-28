@@ -13,4 +13,6 @@ Beyond my own research, I am the author of several software packages for Stata, 
 
 From 2017 to 2026, I worked at Columbia's [History Lab](https://lab.history.columbia.edu), using natural language processing and text analysis to study declassified government documents. I wrote a Python pipeline to perform Named Entity Recognition and Named Entity Linking on History Lab's collection of more than 5 million documents. I also wrote Stata and R interfaces for History Lab's API which allow users to download our data using either program. 
 
+In January 2027, I will start working at the Department of History at the University of Toronto as a Research Associate. I will develop natural language processing tools for [Canada Declassified](https://declassified.library.utoronto.ca/).
+
 My commitment to advancing data accessibility and computational tools continues to drive my work, bridging the gap between political science, economics, and cutting-edge data science techniques. 

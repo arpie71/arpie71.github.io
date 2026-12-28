@@ -19,7 +19,7 @@ Education
 Work experience
 ======
 
-* 1/2027 Research Scholar
+* 1/2027 Research Associate
   * University of Toronto, Department of History
      * Developed pipeline for Named Entity Recognition and Named Entity Linking on Canadian declassified government documents
      * Will work on OCR package to improve OCR quality
